@@ -1,6 +1,39 @@
 {
   "videos": [
     {
+      "id": "tzVFA_soB5Y",
+      "title": "d",
+      "youtubeUrl": "https://www.youtube.com/watch?v=tzVFA_soB5Y",
+      "broadcastDate": "2026-11-28",
+      "channelName": "Mondo",
+      "duration": "00:00:00",
+      "description": "",
+      "tags": ["GTA5","STGR2","MonD"],
+      "memo": ""
+    },
+    {
+      "id": "9aPDZ0OLkq4",
+      "title": "d",
+      "youtubeUrl": "https://www.youtube.com/watch?v=9aPDZ0OLkq4",
+      "broadcastDate": "2026-11-27",
+      "channelName": "Mondo",
+      "duration": "7:10:31",
+      "description": "미코다요와 4목, 리버시",
+      "tags": ["GTA5","STGR2","MonD"],
+      "memo": ""
+    },
+    {
+      "id": "969B6Yd0tZc",
+      "title": "d",
+      "youtubeUrl": "https://www.youtube.com/watch?v=969B6Yd0tZc",
+      "broadcastDate": "2026-11-26",
+      "channelName": "Mondo",
+      "duration": "6:55:45",
+      "description": "1vs5 클러치, 몬디미츠에이무의 헤어질 때 망상",
+      "tags": ["GTA5","STGR2","MonD"],
+      "memo": ""
+    },
+    {
       "id": "YdpUUZ6fJMg",
       "title": "d",
       "youtubeUrl": "https://www.youtube.com/watch?v=YdpUUZ6fJMg",
@@ -8,7 +41,7 @@
       "channelName": "Mondo",
       "duration": "5:25:05",
       "description": "새로운 중형 범죄(객선) 추가, 고우상 야미오치",
-      "tags": ["GTA5","STGR","MonD"],
+      "tags": ["GTA5","STGR2","MonD"],
       "memo": ""
     },
     {
@@ -30,7 +63,7 @@
       "channelName": "Mondo",
       "duration": "7:54:25",
       "description": "Chill의 날, 코미네와 갱에 대해 토론, 자전거 체이스",
-      "tags": ["GTA5","STGR","MonD","STGRFV Casual"],
+      "tags": ["GTA5","STGR2","MonD","STGRFV Casual"],
       "memo": ""
     },
     {
@@ -41,7 +74,7 @@
       "channelName": "Mondo",
       "duration": "6:32:17",
       "description": "가치그라 8일차: 개인의vs핑크갱 항쟁. 스토그라:잡담 나시마의 최대의 실수 에스타크",
-      "tags": ["GTA5","ガチグラ２","STGR","MonD"],
+      "tags": ["GTA5","ガチグラ２","STGR2","MonD"],
       "memo": ""
     },
     {
@@ -52,7 +85,7 @@
       "channelName": "Mondo",
       "duration": "4:14:11",
       "description": "가치그라 7일차:누명보상으로 전차 선물, 핑크갱의 퍼시픽 중 무단침입, 전차로 경찰 습격, 1vs1 상대 놀리기. 스토그라: 무기 알바, 부스팅",
-      "tags": ["GTA5","ガチグラ２","STGR","MonD"],
+      "tags": ["GTA5","ガチグラ２","STGR2","MonD"],
       "memo": ""
     },
     {
@@ -63,7 +96,7 @@
       "channelName": "Mondo",
       "duration": "4:59:30",
       "description": "4명이서 들어가면 한 명은 살겠지, 새로운 멤버후보는 없나? 코미네와 잡담",
-      "tags": ["GTA5","STGR","MonD"],
+      "tags": ["GTA5","STGR2","MonD"],
       "memo": ""
     },
     {
@@ -118,7 +151,7 @@
       "channelName": "Mondo",
       "duration": "1:50:17",
       "description": "리방. 핑 140 1vs1. 이누루리:부스팅 대응",
-      "tags": ["GTA5","ガチグラ２","STGR","Ruri"],
+      "tags": ["GTA5","ガチグラ２","STGR2","Ruri"],
       "memo": ""
     },
     {
@@ -140,7 +173,7 @@
       "channelName": "Mondo",
       "duration": "7:30:59",
       "description": "펫 구입 후 경찰견 테스트. 가치그라 1일차:미코다요와 무한 1vs1",
-      "tags": ["GTA5","STGR","Ruri","ガチグラ２","MonD"],
+      "tags": ["GTA5","STGR2","Ruri","ガチグラ２","MonD"],
       "memo": ""
     },
     {
