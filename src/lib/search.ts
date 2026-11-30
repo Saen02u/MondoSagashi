@@ -28,13 +28,14 @@ export function filterVideos(
     }
 
     const titleMatch = video.title.toLowerCase().includes(query);
-    const channelMatch = video.channelName.toLowerCase().includes(query);
     const descMatch = video.description.toLowerCase().includes(query);
+    const dateMatch = video.broadcastDate.toLowerCase().includes(query);
     const tagMatch = video.tags.some((tag) =>
       tag.toLowerCase().includes(query)
     );
+    const memoMatch = video.memo.toLowerCase().includes(query);
 
-    return titleMatch || channelMatch || descMatch || tagMatch;
+    return titleMatch || descMatch || dateMatch || tagMatch || memoMatch;
   });
 }
 
