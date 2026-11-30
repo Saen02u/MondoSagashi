@@ -33,32 +33,32 @@ export const Pagination: React.FC<PaginationProps> = ({
         pages.push(i);
       }
     } else {
-      pages.push(1);
+      //pages.push(1);
       
-      let start = Math.max(2, currentPage - 1);
-      let end = Math.min(totalPages - 1, currentPage + 1);
+      let start = Math.max(1, currentPage - 2);
+      let end = Math.min(totalPages, currentPage + 2);
 
       if (currentPage <= 3) {
-        start = 2;
-        end = 4;
+        start = 1;
+        end = 5;
       } else if (currentPage >= totalPages - 2) {
-        start = totalPages - 3;
-        end = totalPages - 1;
+        start = totalPages - 4;
+        end = totalPages;
       }
-
+      /*
       if (start > 2) {
         pages.push('ellipsis');
       }
-
+      */
       for (let i = start; i <= end; i++) {
         pages.push(i);
       }
-
+      /*
       if (end < totalPages - 1) {
         pages.push('ellipsis');
       }
-
-      pages.push(totalPages);
+      */
+      //pages.push(totalPages);
     }
 
     return pages;
@@ -98,21 +98,21 @@ export const Pagination: React.FC<PaginationProps> = ({
           disabled={currentPage === 1}
           aria-label="첫 페이지로 이동"
           title="첫 페이지"
-          className="p-2 rounded text-slate-400 hover:text-slate-200 hover:bg-slate-800/80 disabled:opacity-30 disabled:pointer-events-none transition-colors border border-transparent hover:border-slate-700/60"
+          className="inline-flex items-center justify-center w-7 h-7 sm:w-8 sm:h-8 rounded text-slate-300 bg-slate-900/60 border border-slate-800 hover:text-amber-300 hover:bg-slate-800/80 hover:border-slate-700 disabled:opacity-30 disabled:pointer-events-none transition-colors shrink-0 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-amber-500"
         >
           <ChevronsLeft className="w-4 h-4" />
         </button>
 
         {/* Previous Page */}
         <button
-          onClick={() => handlePageSelect(currentPage - 1)}
+          onClick={() => handlePageSelect(currentPage - 5 > 0 ? currentPage - 5 : 1)}
           disabled={currentPage === 1}
           aria-label="이전 페이지로 이동"
           title="이전 페이지"
-          className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded text-xs text-slate-300 hover:text-amber-300 hover:bg-slate-800/80 disabled:opacity-30 disabled:pointer-events-none transition-colors border border-slate-800"
+          className="inline-flex items-center justify-center w-7 h-7 sm:w-8 sm:h-8 rounded text-slate-300 bg-slate-900/60 border border-slate-800 hover:text-amber-300 hover:bg-slate-800/80 hover:border-slate-700 disabled:opacity-30 disabled:pointer-events-none transition-colors shrink-0 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-amber-500"
         >
-          <ChevronLeft className="w-3.5 h-3.5" />
-          <span className="hidden sm:inline">이전</span>
+          <ChevronLeft className="w-4 h-4" />
+          
         </button>
 
         {/* Page Number Buttons */}
@@ -149,14 +149,14 @@ export const Pagination: React.FC<PaginationProps> = ({
 
         {/* Next Page */}
         <button
-          onClick={() => handlePageSelect(currentPage + 1)}
+          onClick={() => handlePageSelect(currentPage + 5 <= totalPages ? currentPage + 5 : totalPages)}
           disabled={currentPage === totalPages}
           aria-label="다음 페이지로 이동"
           title="다음 페이지"
-          className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded text-xs text-slate-300 hover:text-amber-300 hover:bg-slate-800/80 disabled:opacity-30 disabled:pointer-events-none transition-colors border border-slate-800"
+          className="inline-flex items-center justify-center w-7 h-7 sm:w-8 sm:h-8 rounded text-slate-300 bg-slate-900/60 border border-slate-800 hover:text-amber-300 hover:bg-slate-800/80 hover:border-slate-700 disabled:opacity-30 disabled:pointer-events-none transition-colors shrink-0 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-amber-500"
         >
-          <span className="hidden sm:inline">다음</span>
-          <ChevronRight className="w-3.5 h-3.5" />
+          
+          <ChevronRight className="w-4 h-4" />
         </button>
 
         {/* Last Page */}
@@ -165,7 +165,7 @@ export const Pagination: React.FC<PaginationProps> = ({
           disabled={currentPage === totalPages}
           aria-label="마지막 페이지로 이동"
           title="마지막 페이지"
-          className="p-2 rounded text-slate-400 hover:text-slate-200 hover:bg-slate-800/80 disabled:opacity-30 disabled:pointer-events-none transition-colors border border-transparent hover:border-slate-700/60"
+          className="inline-flex items-center justify-center w-7 h-7 sm:w-8 sm:h-8 rounded text-slate-300 bg-slate-900/60 border border-slate-800 hover:text-amber-300 hover:bg-slate-800/80 hover:border-slate-700 disabled:opacity-30 disabled:pointer-events-none transition-colors shrink-0 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-amber-500"
         >
           <ChevronsRight className="w-4 h-4" />
         </button>
