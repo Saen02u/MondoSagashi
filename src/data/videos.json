@@ -1,6 +1,28 @@
 {
   "videos": [
     {
+      "id": "RSgKGtyqRYY",
+      "title": "vcr rust day2",
+      "youtubeUrl": "https://www.youtube.com/watch?v=RSgKGtyqRYY",
+      "broadcastDate": "2026-12-02",
+      "channelName": "Mondo",
+      "duration": "7:56:57",
+      "description": "팀 대항 RUST PvP 2일차",
+      "tags": ["RUST", "PvPRUST"],
+      "memo": ""
+    },
+    {
+      "id": "Oq_Y5H3Ghm4",
+      "title": "rust",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Oq_Y5H3Ghm4",
+      "broadcastDate": "2026-12-01",
+      "channelName": "Mondo",
+      "duration": "6:54:34",
+      "description": "팀 대항 RUST PvP 1일차(w. 梟雄しろや, 兎咲ミミ, RainBrain, アマル、みこだよ)",
+      "tags": ["RUST", "PvPRUST"],
+      "memo": ""
+    },
+    {
       "id": "Z3_bnhZl1xI",
       "title": "d",
       "youtubeUrl": "https://www.youtube.com/watch?v=Z3_bnhZl1xI",
@@ -9,7 +31,7 @@
       "duration": "7:25:56",
       "description": "무한 중형범죄, 내 자리",
       "tags": ["GTA%","STGR2","MonD"],
-      "memo": "# MonD \"내 자리\"\n[俺の席](https://clips.twitch.tv/EvilToughGrouseCoolStoryBob-UQCN_AWC52V-uRRC)"
+      "memo": "MonD \"내 자리\"\n[俺の席](https://clips.twitch.tv/EvilToughGrouseCoolStoryBob-UQCN_AWC52V-uRRC)"
     },
     {
       "id": "tzVFA_soB5Y",
