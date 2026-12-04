@@ -1,6 +1,39 @@
 {
   "videos": [
     {
+      "id": "RGVWR5wy3xI",
+      "title": "d",
+      "youtubeUrl": "https://www.youtube.com/watch?v=RGVWR5wy3xI",
+      "broadcastDate": "2026-12-04",
+      "channelName": "Mondo",
+      "duration": "4:28:48",
+      "description": "2인 한계 객선, 에이무 주도 흑회의, 부스팅 교전",
+      "tags": ["GTA5","STGR2","MonD"],
+      "memo": ""
+    },
+    {
+      "id": "n7dEvT4Fx8M",
+      "title": "【リネージュ クラシック】新作MMORPGを教えてもらう　w/yukishiroコーチ,Cpt,kinako",
+      "youtubeUrl": "https://www.youtube.com/watch?v=n7dEvT4Fx8M",
+      "broadcastDate": "2026-12-04",
+      "channelName": "Mondo",
+      "duration": "2:01:15",
+      "description": "리니지 클래식 광고 방송",
+      "tags": ["Lineage Classic","PR"],
+      "memo": ""
+    },
+    {
+      "id": "obybkSWPt4U",
+      "title": "d",
+      "youtubeUrl": "https://www.youtube.com/watch?v=obybkSWPt4U",
+      "broadcastDate": "2026-12-03",
+      "channelName": "Mondo",
+      "duration": "7:54:03",
+      "description": "팀 대항 RUST PvP 3일차",
+      "tags": ["RUST","PvPRUST","GTA5","STGR2","Ruri"],
+      "memo": ""
+    },
+    {
       "id": "RSgKGtyqRYY",
       "title": "vcr rust day2",
       "youtubeUrl": "https://www.youtube.com/watch?v=RSgKGtyqRYY",
@@ -8,7 +41,7 @@
       "channelName": "Mondo",
       "duration": "7:56:57",
       "description": "팀 대항 RUST PvP 2일차",
-      "tags": ["RUST", "PvPRUST"],
+      "tags": ["RUST","PvPRUST"],
       "memo": ""
     },
     {
@@ -19,7 +52,7 @@
       "channelName": "Mondo",
       "duration": "6:54:34",
       "description": "팀 대항 RUST PvP 1일차(w. 梟雄しろや, 兎咲ミミ, RainBrain, アマル、みこだよ)",
-      "tags": ["RUST", "PvPRUST"],
+      "tags": ["RUST","PvPRUST"],
       "memo": ""
     },
     {
@@ -30,7 +63,7 @@
       "channelName": "Mondo",
       "duration": "7:25:56",
       "description": "무한 중형범죄, 내 자리",
-      "tags": ["GTA%","STGR2","MonD"],
+      "tags": ["GTA5","STGR2","MonD"],
       "memo": "MonD \"내 자리\"\n[俺の席](https://clips.twitch.tv/EvilToughGrouseCoolStoryBob-UQCN_AWC52V-uRRC)"
     },
     {
@@ -84,7 +117,7 @@
       "broadcastDate": "2026-11-23",
       "channelName": "Mondo",
       "duration": "5:43:21",
-      "description": "ROB RUN, Machine Party(w. Selley, Vanilla)",
+      "description": "ROB RUN, Machine Party(w. Selly, Vanilla)",
       "tags": ["ROB RUN","Machine Party"],
       "memo": ""
     },
@@ -4275,8 +4308,8 @@
       "broadcastDate": "2025-01-26",
       "channelName": "Mondo",
       "duration": "5:53:06",
-      "description": "",
-      "tags": [],
+      "description": "미츠의 올인 체험 신청",
+      "tags": ["GTA5","STGR","MonD","ALLIN"],
       "memo": ""
     },
     {
@@ -4704,7 +4737,7 @@
       "broadcastDate": "2024-12-08",
       "channelName": "Mondo",
       "duration": "11:04:44",
-      "description": "",
+      "description": "그 소문의 젠토노(리사 구출작전)",
       "tags": ["GTA5","VCR GTA3"],
       "memo": ""
     },
@@ -4715,9 +4748,9 @@
       "broadcastDate": "2024-12-07",
       "channelName": "Mondo",
       "duration": "11:10:33",
-      "description": "",
+      "description": "아오이 쿠루마(잇시 스포츠)의 전설",
       "tags": ["GTA5","VCR GTA3"],
-      "memo": ""
+      "memo": "자동차가 한계..입니다.. 하지만, 포기하지 않아 난."
     },
     {
       "id": "LqXvNpzs--w",
