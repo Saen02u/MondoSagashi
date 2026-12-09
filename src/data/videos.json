@@ -1,13 +1,35 @@
 {
   "videos": [
     {
+      "id": "kA-penJz4Rs",
+      "title": "d",
+      "youtubeUrl": "https://www.youtube.com/watch?v=kA-penJz4Rs",
+      "broadcastDate": "2026-12-06",
+      "channelName": "Mondo",
+      "duration": "6:42:36",
+      "description": "",
+      "tags": ["GTA5","STGR2","MonD"],
+      "memo": ""
+    },
+    {
+      "id": "TqRpJDXDE_c",
+      "title": "d",
+      "youtubeUrl": "https://www.youtube.com/watch?v=TqRpJDXDE_c",
+      "broadcastDate": "2026-12-05",
+      "channelName": "Mondo",
+      "duration": "7:34:22",
+      "description": "고카트로 경찰습격",
+      "tags": ["GTA5","STGR2","MonD"],
+      "memo": ""
+    },
+    {
       "id": "RGVWR5wy3xI",
       "title": "d",
       "youtubeUrl": "https://www.youtube.com/watch?v=RGVWR5wy3xI",
       "broadcastDate": "2026-12-04",
       "channelName": "Mondo",
       "duration": "4:28:48",
-      "description": "2인 한계 객선, 에이무 주도 흑회의, 부스팅 교전",
+      "description": "2인 한계 객선, 에이무 주최 흑회의(중형 수주 중 좀비, 포치포치), 부스팅 교전",
       "tags": ["GTA5","STGR2","MonD"],
       "memo": ""
     },
