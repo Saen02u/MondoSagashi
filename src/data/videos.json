@@ -1,6 +1,39 @@
 {
   "videos": [
     {
+      "id": "lJtXmhoiks8",
+      "title": "VCR 1",
+      "youtubeUrl": "https://www.youtube.com/watch?v=lJtXmhoiks8",
+      "broadcastDate": "2026-12-13",
+      "channelName": "Mondo",
+      "duration": "00:00:00",
+      "description": "VCR STORY 1일차. 마가오 경찰 시작, 꽃 순찰(페인토, 시로만타, 쿄유 시로야)",
+      "tags": ["GTA5","VCR STORY"],
+      "memo": ""
+    },
+    {
+      "id": "yCBg3XtFYM8",
+      "title": "d",
+      "youtubeUrl": "https://www.youtube.com/watch?v=yCBg3XtFYM8",
+      "broadcastDate": "2026-12-12",
+      "channelName": "Mondo",
+      "duration": "6:43:58",
+      "description": "BJ론 사과 기자회견, 마룬 사냥",
+      "tags": ["GTA5","STGR2","MonD"],
+      "memo": ""
+    },
+    {
+      "id": "Em2FJ9mIhb8",
+      "title": "d",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Em2FJ9mIhb8",
+      "broadcastDate": "2026-12-11",
+      "channelName": "Mondo",
+      "duration": "6:12:51",
+      "description": "",
+      "tags": ["GTA5","STGR2","MonD"],
+      "memo": ""
+    },
+    {
       "id": "zP-6iwmrVTg",
       "title": "d",
       "youtubeUrl": "https://www.youtube.com/watch?v=zP-6iwmrVTg",
